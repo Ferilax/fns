@@ -43,7 +43,6 @@
 		// -------------------------------------------------------------
 		function handleClickOutside(e) {
 			const isClicked = e.target.closest(CLASSES.SELECT)
-			console.log(1)
 			if (!isClicked) {
 				document.removeEventListener("click", handleClickOutside)
 				select.classList.remove(CLASSES.OPENED)
