@@ -1,0 +1,31 @@
+:root {
+	--dark-blue: #0E5399;
+	--blue: #0F63B1;
+	--orange: #F17B2B;
+	--light-grey: #F0F4FA;
+	--middle-grey: #ACACAC;
+	--grey: #CCCCCC;
+	--dark-grey: #5C5C5C;
+
+	--container-padding: 50px;
+
+	--z-header: 40;
+	--z-popover: 50;
+	--z-modal: 100;
+
+	@media (width < 1200px) {
+		--container-padding: 40px;
+	}
+
+	@media (width < 1024px) {
+		--container-padding: 30px;
+	}
+
+	@media (width < 768px) {
+		--container-padding: 25px;
+	}
+
+	@media (width < 425px) {
+		--container-padding: 20px;
+	}
+}

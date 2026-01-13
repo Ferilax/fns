@@ -1,0 +1,25 @@
+.component_checkbox {
+	height: 14px;
+	width: 14px;
+	flex: 0 0 14px;
+
+	border-radius: 2px;
+	background: var(--grey);
+	cursor: pointer;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	&:has(input:checked) {
+		background: url("../image/icons/checked.svg") 50% no-repeat var(--grey);
+	}
+
+	input {
+		position: absolute;
+		z-index: -9999;
+		width: 0;
+		height: 0;
+		visibility: hidden;
+	}
+}

@@ -1,0 +1,35 @@
+.component_tag-checkbox {
+	border: 1px solid white;
+	border-radius: 100px;
+	width: fit-content;
+	font-size: 14px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	height: 26px;
+	padding: 0 12px;
+
+	cursor: pointer;
+	user-select: none;
+	transition: .15s;
+
+	input {
+		position: absolute;
+		width: 0;
+		height: 0;
+		visibility: hidden;
+		z-index: -9999;
+	}
+
+	&:has(input:checked) {
+		background: white;
+		color: var(--dark-blue);
+	}
+
+	@media (width < 1024px) {
+		height: 32px;
+		font-size: 12px;
+	}
+}

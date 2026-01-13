@@ -1,0 +1,13 @@
+.component_input {
+	height: 40px;
+	border-radius: 12px;
+	border-bottom: 1px solid var(--middle-grey);
+	min-width: 0;
+	padding: 0 16px;
+	color: var(--dark-grey);
+
+	&::placeholder {
+		font-weight: 500;
+		color: var(--middle-grey);
+	}
+}

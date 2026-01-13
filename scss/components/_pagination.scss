@@ -1,0 +1,41 @@
+.splide__pagination {
+	gap: 16px;
+	align-items: center;
+
+	li {
+		display: flex;
+	}
+
+	.splide__pagination__page {
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+		background: #FFFFFF;
+		opacity: .6;
+		position: relative;
+
+		&::after {
+			content: "";
+			position: absolute;
+			left: 50%;
+			top: 50%;
+			translate: -50% -50%;
+			width: 18px;
+			height: 18px;
+			border-radius: 50%;
+			border: 1px solid white;
+			opacity: 0;
+		}
+
+		&.is-active {
+			opacity: 1;
+			width: 10px;
+			height: 10px;
+
+			&::after {
+				opacity: 1;
+			}
+		}
+	}
+
+}

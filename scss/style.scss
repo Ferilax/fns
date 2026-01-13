@@ -1,0 +1,73 @@
+@import "fonts";
+@import "nullstyle";
+@import "vars";
+@import "abstracts/mixins";
+@import "abstracts/templates";
+
+@import "components/header";
+@import "components/footer";
+@import "components/pagination";
+@import "components/input";
+@import "components/checkbox";
+@import "components/search";
+@import "components/select";
+@import "components/tag-checkbox";
+@import "components/arrows";
+
+@import "components/sections";
+
+.page_main {
+	@import "pages/main";
+}
+
+.page_open-programs {
+	@import "pages/open-programs";
+}
+
+.page_corporate-programs {
+	@import "pages/corporate-programs";
+}
+
+.page_for-employees {
+	@import "pages/for-employees";
+}
+
+.page_activity,
+.page_event {
+	@import "pages/event";
+}
+
+.page_news {
+	@import "pages/news";
+}
+
+html {
+	&._lock-scroll {
+		overflow: hidden;
+		scrollbar-gutter: stable;
+		position: relative;
+	}
+
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: "Golos Text";
+	color: white;
+	line-height: 1.2;
+	scroll-behavior: smooth;
+}
+
+.container {
+	max-width: 1380px;
+	padding: 0 var(--container-padding);
+	margin: auto;
+}
+
+.paint {
+	contain: paint;
+}
+
+section {
+	scroll-margin-top: 40px;
+}

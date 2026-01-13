@@ -1,0 +1,30 @@
+.splide__arrows {
+	display: flex;
+	gap: 4px;
+
+	.splide__arrow {
+		display: flex;
+
+		&:hover {
+			.icon-bg {
+				fill: var(--dark-blue);
+			}
+		}
+
+		&:disabled {
+			cursor: default;
+
+			.icon-bg {
+				fill: var(--grey);
+			}
+		}
+	}
+
+	.icon-bg {
+		transition: .25s;
+	}
+
+	@media (width < 1024px) {
+		display: none;
+	}
+}
