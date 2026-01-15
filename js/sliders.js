@@ -71,7 +71,6 @@ import "./libs/splide.min.js"
 	})
 
 	createSwiper("#splide_cases", {
-		padding: "calc((100vw - 100%) / 2)",
 		gap: 16,
 		perPage: 2,
 		omitEnd: true,
@@ -79,6 +78,9 @@ import "./libs/splide.min.js"
 		arrows: true,
 
 		breakpoints: {
+			1023: {
+				padding: "calc((100vw - 100%) / 2)",
+			},
 			767: {
 				gap: 8,
 				fixedWidth: 285,
@@ -87,7 +89,6 @@ import "./libs/splide.min.js"
 	})
 
 	createSwiper("#splide_professors", {
-		padding: "calc((100vw - 100%) / 2)",
 		gap: 16,
 		omitEnd: true,
 		fixedWidth: 248,
@@ -95,6 +96,9 @@ import "./libs/splide.min.js"
 		arrows: true,
 
 		breakpoints: {
+			1023: {
+				padding: "calc((100vw - 100%) / 2)",
+			},
 			767: {
 				fixedWidth: 285,
 				gap: 8,
@@ -120,13 +124,13 @@ import "./libs/splide.min.js"
 	})
 
 	createSwiper("#splide_comments", {
-		padding: "calc((100vw - 100%) / 2)",
 		gap: 16,
 		perPage: 2,
 		arrows: true,
 
 		breakpoints: {
 			1023: {
+				padding: "calc((100vw - 100%) / 2)",
 				focus: 0,
 				omitEnd: true,
 			},

@@ -316,7 +316,6 @@
 	}
 
 	.splide__track {
-		margin: 0 calc((100vw - 100%) / -2);
 		margin-top: 48px;
 	}
 
@@ -397,6 +396,7 @@
 		padding: 0 0 50px;
 
 		.splide__track {
+			margin: 0 calc((100vw - 100%) / -2);
 			margin-top: 26px;
 		}
 	}
@@ -423,7 +423,7 @@
 	background: var(--blue);
 
 	.splide__track {
-		margin: 48px calc((100vw - 100%) / -2) 0;
+		margin-top: 48px;
 	}
 
 	.head {
@@ -493,7 +493,7 @@
 		padding: 26px 0 32px;
 
 		.splide__track {
-			margin-top: 26px;
+			margin: 26px calc((100vw - 100%) / -2) 0;
 		}
 	}
 

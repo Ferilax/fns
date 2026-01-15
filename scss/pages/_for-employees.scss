@@ -764,7 +764,7 @@
 	}
 
 	.splide__track {
-		margin: 48px calc((100vw - 100%) / -2) 0;
+		margin-top: 48px;
 	}
 
 	.splide__slide {
@@ -810,7 +810,7 @@
 		padding: 26px 0 66px;
 
 		.splide__track {
-			margin-top: 26px;
+			margin: 26px calc((100vw - 100%) / -2) 0;
 		}
 
 		.card-text {
